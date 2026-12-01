@@ -14,11 +14,9 @@ GRAPH ADA es una aplicación de gestión y optimización de rutas mediante algor
 
 ## Instalación en Windows
 
-1. Entra en la sección **Releases** de este repositorio.
-2. Descarga el archivo `GraphADA.exe`.
-3. Espera a que termine la descarga.
-4. Abre el archivo `GraphADA.exe` para iniciar la aplicación.
-5. Si Windows muestra una advertencia de seguridad, verifica que descargaste el archivo desde este repositorio antes de permitir su ejecución.
+## Descargar GRAPH ADA
+
+[Descargar GRAPH ADA para Windows](https://github.com/jesus13w/Graph-ADA/releases/tag/v3.3.2)
 
 **No necesitas instalar Python ni configurar un entorno de desarrollo para utilizar la versión ejecutable.**
 
